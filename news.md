@@ -3,7 +3,13 @@ layout: page
 title: news
 permalink: /news/
 ---
-## Recent events
+## Recent  and upcoming events 
+
+I will be co-chairing the [Graph Learning and Intelligent Networked Systems: From Methods to Infrastructure Applications](https://ictopen.nl/track-graph-learning-and-intelligent-networked-systems-from-methods-to-infrastructure-applications) track at [ICT.open](https://ictopen.nl/).
+
+[Relational Artificial Intelligence and Graph Learning](https://www.tilburguniversity.edu/about/schools/tshd/departments/dca/relational-artificial-intelligence-and-graph-learning) cluster is launched in the CSAI research center.
+
+We submitted [A Generative Model for Higher-Order Network Dynamics](https://arxiv.org/abs/2611.24638).
 
 I served as a jury member in the PDEng defense of Knarik Sahakyan (JADS) on 25 September 2026.
 
@@ -13,11 +19,11 @@ Our paper "A Grid-Aware Spatio-Temporal Framework for Probabilistic Load Forecas
 
 Our paper "Set Classification with Probabilistic Learning Vector Quantization on the Grassmann Manifold" is accepted at [IJCNN 2026](https://attend.ieee.org/wcci-2026/ijcnn-2026-topics/).
 
+## Past
+
 I was a member of the poster and demo jury of [NWO ICT.OPEN 2026](https://ictopen.nl/) and of the poster jury of [Alice & Eve 2026](https://alice-and-eve.github.io/2026/).
 
 I served as a jury member in the PDEng defense of Yue Pan (JADS) on 31 March 2026.
-
-## Past
 
 Hezha Mohammedkhan [defended](https://www.tilburguniversity.edu/current/events/phd-defense-hezha-mohammedkhan) her PhD on 23 March 2026.
 
