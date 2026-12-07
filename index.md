@@ -1,7 +1,7 @@
 
 I am an associate professor in the [Department of Intelligent Systems](https://www.tilburguniversity.edu/about/schools/tshd/departments/dis), part of the [Cognitive Science and Artificial Intelligence research center](https://www.tilburguniversity.edu/about/schools/tshd/departments/dca) at Tilburg University.
 
-I studied mathematics at Koç University and did my PhD in the discrete algebra and geometry group at Eindhoven University of Technology (TU/e), defending in January 2012. My thesis generalised a classical combinatorial theorem of Erdős, Ko and Rado on families of intersecting sets, using algebraic graph theory and combinatorics. I then worked for four years in banking and consultancy as a quantitative analyst and data analyst, mostly with financial and trade data. In 2016 I returned to academia as a postdoc in the System Architecture and Networking group at TU/e, working on computational trust, machine learning and sensor data. In 2018, I landed to department of Cognitive Science and Artificial Intelligence, where I also took management responsibilities, serving in the educational management team (curriculum team) as the Thesis coordinator of Master and Bachelor Cognitive Science and Artificial Intelligence programs for several years.  I am in the department management team of the Intelligent Systems department currently.
+I studied mathematics at Koç University and did my PhD in the discrete algebra and geometry group at Eindhoven University of Technology (TU/e), defending in January 2012. My thesis generalised a classical combinatorial theorem of Erdős, Ko and Rado on families of intersecting sets, using algebraic graph theory and combinatorics. I then worked for four years in banking and consultancy as a quantitative analyst and data analyst, mostly with financial and trade data. In 2016 I returned to academia as a postdoc in the System Architecture and Networking group at TU/e, working on computational trust, machine learning and sensor data. In 2018, I landed to department of Cognitive Science and Artificial Intelligence, where I also took management responsibilities, serving in the educational management team (curriculum team) as the Thesis coordinator of Master and Bachelor Cognitive Science and Artificial Intelligence programs for several years.  I am in the department management team of the Intelligent Systems department currently. I am also leading  the [Relational Artificial Intelligence and Graph Learning Lab](https://www.tilburguniversity.edu/about/schools/tshd/departments/dca/relational-artificial-intelligence-and-graph-learning)
 
 ### Research
 
@@ -16,7 +16,7 @@ Data science projects with a social aspect motivate me. Several of my projects u
 
 ###  Other Roles
 
-I am lab manager of the ICAI lab [Ilustre](https://www.icai.ai/labs/ilustre-lab), chair of the informatics board of the [Lorentz Center](https://www.lorentzcenter.nl), and lead the Relational Artificial Intelligence and Graph Learning Lab. 
+I am lab manager of the ICAI lab [Ilustre](https://www.icai.ai/labs/ilustre-lab), chair of the informatics board of the [Lorentz Center](https://www.lorentzcenter.nl). 
 
 For my university profile, see [here](https://www.tilburguniversity.edu/staff/c-guven).
 
